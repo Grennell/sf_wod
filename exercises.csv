@@ -1,0 +1,44 @@
+name,muscles,kit,type
+Deadlift,back hamstrings glutes,barbell,main
+Barbell row,back,barbell,main
+Pull-ups,back arms,pull-up bar,main
+Lat pulldown,back,cables,main
+Seated cable row,back,cables,accessory
+Dumbbell row,back,dumbbells,accessory
+Inverted row,back,rack,accessory
+Bench press,chest arms,barbell;bench,main
+Incline dumbbell press,chest shoulders,dumbbells;bench,main
+Press-ups,chest,none,main
+Dumbbell fly,chest,dumbbells;bench,accessory
+Cable fly,chest,cables,accessory
+Plyo press-ups,chest,none,power
+Overhead press,shoulders,barbell,main
+Push press,shoulders,barbell,main power
+Lateral raise,shoulders,dumbbells,accessory
+Face pull,shoulders back,bands,accessory
+Barbell curl,arms,barbell,accessory
+Hammer curl,arms,dumbbells,accessory
+Close-grip bench,arms chest,barbell;bench,main
+Band triceps pushdown,arms,bands,accessory
+Back squat,quads glutes,barbell;rack,main
+Front squat,quads,barbell;rack,main
+Bulgarian split squat,quads glutes,bench,main
+Walking lunge,quads glutes,none,accessory
+Leg press,quads,machines,main
+Leg extension,quads,machines,accessory
+Jump squat,quads glutes,none,power
+Romanian deadlift,hamstrings glutes,barbell,main
+Nordic curl,hamstrings,none,accessory
+Leg curl,hamstrings,machines,accessory
+Hip thrust,glutes,barbell;bench,main
+Kettlebell swing,glutes hamstrings back,kettlebell,power
+Power clean,back quads glutes,barbell,main power
+Hang snatch,back shoulders,barbell,main power
+Box jump,quads glutes,box,power
+Med ball slam,core back,med ball,power
+Med ball rotational throw,core,med ball,power
+Hanging knee raise,core,pull-up bar,accessory
+Ab rollout,core,barbell,accessory
+Side plank,core,none,accessory
+Dead bug,core,none,accessory
+Pallof press,core,bands,accessory
